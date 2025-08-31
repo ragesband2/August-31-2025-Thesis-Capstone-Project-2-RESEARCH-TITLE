@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thesis Presentation</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f9f9f9;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        .title-section {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .title-section h1 {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .title-section h2 {
+            font-size: 22px;
+            margin-bottom: 20px;
+            color: #555;
+        }
+        
+        .title-section p {
+            margin-bottom: 15px;
+            color: #666;
+        }
+        
+        .tables-section {
+            margin-top: 30px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+        
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+        
+        img {
+            max-width: 80px;
+            height: auto;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: transform 0.3s;
+        }
+        
+        img:hover {
+            transform: scale(1.05);
+        }
+        
+        /* Animation Classes */
+        .animate-color {
+            animation: colorShift 2s ease-in-out infinite;
+            box-shadow: 0 0 15px currentColor;
+        }
+        
+        @keyframes colorShift {
+            0% { color: #FF5733; }
+            25% { color: #33FF57; }
+            50% { color: #3357FF; }
+            75% { color: #F033FF; }
+            100% { color: #FF5733; }
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .container {
+                padding: 10px;
+            }
+            
+            .title-section h1 {
+                font-size: 24px;
+            }
+            
+            .title-section h2 {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Title Section -->
+        <div class="title-section">
+            <h1>RESEARCH TITLE</h1>
+            <h2>SUBTITLE</h2>
+            <p>A THESIS PRESENTED TO THE FACULTY MEMBERS OF THE</p>
+            <p>COLLEGE OF ARTS AND SCIENCES</p>
+            <p>LYCEUM OF THE PHILIPPINES UNIVERSITY – MANILA</p>
+            <p>SUBMITTED BY:</p>
+            <p>DELA CRUZ, JUAN A.</p>
+            <p>GROUP MEMBERS</p>
+            <p>GROUP MEMBERS</p>
+            <p>GROUP MEMBERS</p>
+            <p>GROUP MEMBERS</p>
+            <p>DATE</p>
+            <p>LYCEUM OF THE PHILIPPINES UNIVERSITY – MANILA</p>
+            <p>Muralla Cor. Real Sts., Intramuros 1002 Manila</p>
+            <p>Tel. Nos. (632) 8527-8253 to 56</p>
+            <p>Website: www.lpu.edu.ph</p>
+        </div>
+        
+        <!-- Tables Section -->
+        <div class="tables-section">
+            <table id="researchTable">
+                <thead>
+                    <tr>
+                        <th>Research Topic</th>
+                        <th>Methodology</th>
+                        <th>Findings</th>
+                        <th>Image</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Artificial Intelligence Applications</td>
+                        <td>Machine Learning Algorithms</td>
+                        <td>Positive Results</td>
+                        <td><img src="https://picsum.photos/seed/ai1/80/60" alt="AI Research"></td>
+                    </tr>
+                    <tr>
+                        <td>Climate Change Analysis</td>
+                        <td>Data Modeling</td>
+                        <td>Alarming Trends</td>
+                        <td><img src="https://picsum.photos/seed/climate1/80/60" alt="Climate Data"></td>
+                    </tr>
+                    <tr>
+                        <td>Renewable Energy Sources</td>
+                        <td>Field Testing</td>
+                        <td>Promising Efficiency</td>
+                        <td><img src="https://picsum.photos/seed/solar1/80/60" alt="Solar Panels"></td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <table id="memberTable">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Role</th>
+                        <th>Contact</th>
+                        <th>Photo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Juan Dela Cruz</td>
+                        <td>Primary Researcher</td>
+                        <td>j.dela.cruz@lpu.edu.ph</td>
+                        <td><img src="https://picsum.photos/seed/juan1/80/60" alt="Juan Dela Cruz"></td>
+                    </tr>
+                    <tr>
+                        <td>Maria Santos</td>
+                        <td>Data Analyst</td>
+                        <td>m.santos@lpu.edu.ph</td>
+                        <td><img src="https://picsum.photos/seed/maria1/80/60" alt="Maria Santos"></td>
+                    </tr>
+                    <tr>
+                        <td>Carlos Reyes</td>
+                        <td>Technical Support</td>
+                        <td>c.reyes@lpu.edu.ph</td>
+                        <td><img src="https://picsum.photos/seed/carlos1/80/60" alt="Carlos Reyes"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Select all clickable elements (images and table cells)
+            const clickableElements = document.querySelectorAll('img, td, th');
+            
+            clickableElements.forEach(element => {
+                element.addEventListener('click', function() {
+                    // Prevent multiple animations
+                    if (this.classList.contains('animate-color')) return;
+                    
+                    // Add animation class
+                    this.classList.add('animate-color');
+                    
+                    // Get text content for speech
+                    let textContent = this.textContent.trim();
+                    if (this.tagName === 'IMG') {
+                        textContent = this.getAttribute('alt') || '';
+                    }
+                    
+                    // Speak the text
+                    if (textContent) {
+                        speakText(textContent);
+                    }
+                    
+                    // Remove animation after 2 seconds
+                    setTimeout(() => {
+                        this.classList.remove('animate-color');
+                    }, 2000);
+                });
+            });
+            
+            // Speech synthesis function
+            function speakText(text) {
+                if ('speechSynthesis' in window) {
+                    const utterance = new SpeechSynthesisUtterance(text);
+                    utterance.rate = 0.9;
+                    utterance.pitch = 1.0;
+                    speechSynthesis.speak(utterance);
+                } else {
+                    console.log('Speech synthesis not supported in this browser.');
+                }
+            }
+        });
+    </script>
+</body>
+</html>
